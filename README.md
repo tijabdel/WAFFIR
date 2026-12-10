@@ -1,88 +1,154 @@
-# 💰 WAFFIR – Application de Gestion Budgétaire Intelligente
+# WAFFIR — Student Budget Management
 
-Projet Web & Base de Données – Application PHP/MySQL
+Web Application for Financial Independence & Responsibility.
+
+**Academic Web & Database Project | ENSA Tangier | 2026**
+
+## 📌 Overview
+
+WAFFIR is a personal budget management web application designed for students and young adults in Morocco.
+
+The platform provides a French-language interface for managing personal finances, tracking expenses and income, and developing better budgeting habits using the Moroccan Dirham (MAD).
+
+## ✨ Features
+
+- User registration and authentication
+- Personal financial dashboard
+- Monthly budget management
+- Expense and income tracking
+- Budget allocation by category
+- Financial statistics and insights
+- Budget assistant interface
+- Community and financial advice sharing
+- User profiles, badges and notifications
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| PHP | Backend development |
+| MySQL | Relational database |
+| PDO | Database connectivity |
+| HTML5 | Web page structure |
+| CSS3 | Responsive interface |
+| JavaScript | Client-side interactivity |
+| XAMPP | Local development environment |
+| phpMyAdmin | Database administration |
+| UML | System modeling |
+| Merise | Database modeling |
+
+## 🏗️ Application Architecture
+
+The application is organized into three main layers:
+
+- **Presentation Layer:** Responsive web interface.
+- **Application Layer:** PHP business logic, authentication and session management.
+- **Data Layer:** MySQL relational database accessed through PDO.
+
+## 🗄️ Database Design
+
+The complete database model includes:
+
+- 10 relational tables
+- 12 foreign key relationships
+- Primary and foreign key constraints
+- Unique constraints and data validation
+- Database indexes
+- Conceptual Data Model (MCD)
+- Logical Data Model (MLD)
+- UML use case and class diagrams
+
+The repository contains two database versions:
+
+- `sql/waffir.sql`: Simplified database for application testing.
+- `BD + UML/SQL FINAL.sql`: Complete relational database design.
+
+## 📂 Project Structure
+
+```text
+WAFFIR/
+├── actions/       # Backend operations
+├── BD + UML/      # Database design and UML documentation
+├── css/           # Stylesheets
+├── images/        # Visual assets
+├── includes/      # Database connection and authentication
+├── pages/         # Application pages
+├── sql/           # Application database script
+├── index.html     # Landing page
+└── README.md      # Project documentation
+```
+
+## 🚀 Installation & Setup
+
+### Prerequisites
+
+- PHP 8+
+- MySQL
+- XAMPP
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/tijabdel/WAFFIR.git
+```
+
+### 2. Configure the local server
+
+Place the WAFFIR folder inside the XAMPP htdocs directory.
+
+Start Apache and MySQL from the XAMPP Control Panel.
+
+### 3. Configure the database
+
+- Open phpMyAdmin.
+- Import `sql/waffir.sql`.
+- Configure your local database connection in `includes/db.php`.
+
+### 4. Launch the application
+
+Open the following address in your browser:
+
+http://localhost/WAFFIR/
+
+## 🔐 Security Mechanisms
+
+- Password hashing
+- PDO prepared statements
+- PHP session-based authentication
+- Server-side input validation
+- Authentication checks for protected pages
+
+## 👥 Project Team
+
+- Mohamed Zakaria Maalim
+- Abdelbarie Tijani
+- Mouad Bounoiar
+
+The project was developed collaboratively, with responsibilities distributed across frontend development, backend integration, and database design.
+
+## 📸 Screenshots
+
+<!-- Add application screenshots here -->
+
+## 📚 Documentation
+
+The project includes:
+
+- Technical project report
+- UML use case diagram
+- UML class diagram
+- Conceptual Data Model (MCD)
+- Logical Data Model (MLD)
+- SQL database implementation
+
+## 🔮 Future Improvements
+
+- Advanced financial recommendations
+- Intelligent notifications
+- Financial statistics export
+- Mobile application
 
 ---
 
-## 📋 Description
-
-**WAFFIR** est une application web de gestion financière personnelle.  
-Elle permet aux utilisateurs de gérer leur budget, suivre leurs dépenses et revenus, analyser leur situation financière et échanger des conseils au sein d’une communauté.
-
----
-
-## ✨ Fonctionnalités
-
-- Inscription et connexion sécurisées  
-- Tableau de bord financier  
-- Gestion des dépenses et revenus  
-- Assistant intelligent de gestion budgétaire  
-- Statistiques et analyses financières  
-- Profil utilisateur avec badges et avatar à initiales  
-- Communauté de partage et de conseils  
-- Système de notifications  
-- Sécurité des données et des sessions  
-
----
-
-## 🛠️ Technologies Utilisées
-
-- **Backend :** PHP 8+  
-- **Base de données :** MySQL  
-- **Frontend :** HTML5, CSS3  
-- **Serveur local :** XAMPP / WAMP / MAMP  
-
----
-
-## 📦 Installation
-
-1. Placer le projet dans le dossier du serveur local  
-2. Créer une base de données nommée `waffir`  
-3. Importer le script SQL du projet  
-4. Configurer la connexion à la base de données  
-5. Lancer l’application depuis le navigateur  
-
----
-
-## 🗄️ Base de Données
-
-### Tables utilisées
-
-- user  
-- budget  
-- transaction  
-- category  
-- category_limit  
-- notification  
-- post  
-- like  
-- badge  
-- user_badge  
-
----
-
-## 🔒 Sécurité
-
-- Hashage des mots de passe  
-- Requêtes préparées (PDO)  
-- Sessions sécurisées  
-- Protection contre les injections SQL  
-
----
-
-## 🚀 Améliorations Futures
-
-- Notifications intelligentes  
-- Export des statistiques  
-- Application mobile  
-- Recommandations financières avancées  
-
----
-
-## 📄 Licence
-
-Projet académique – Usage éducatif
-
----
-
-**WAFFIR – Gérez votre budget intelligemment 💡💰**
+Developed collaboratively as an academic engineering project at ENSA Tangier.
