@@ -144,7 +144,21 @@ The project was developed collaboratively, with responsibilities distributed acr
 
 ## 📸 Screenshots
 
-<!-- Add application screenshots here -->
+
+### Application Homepage
+
+<img width="1917" height="867" alt="Capture d&#39;écran 2026-12-10 130944" src="https://github.com/user-attachments/assets/176c4d35-0492-4f5a-ae3a-89ee254ad4fd" />
+
+
+### Financial Dashboard
+
+<img width="847" height="752" alt="Capture d&#39;écran 2026-12-10 131001" src="https://github.com/user-attachments/assets/44f45ada-8ab8-4f30-b31f-d9bd696478df" />
+
+### MySQL Database Structure
+
+<img width="1544" height="588" alt="WhatsApp Image 2026-12-10 at 13 08 16" src="https://github.com/user-attachments/assets/954eb9df-4d3c-42dd-b965-cc8dce0ec4b2" />
+
+The relational database design includes 10 tables supporting user management, budgets, transactions, categories and community features.
 
 ## 📚 Documentation
 
