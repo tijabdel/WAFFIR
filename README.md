@@ -78,6 +78,21 @@ WAFFIR/
 └── README.md      # Project documentation
 ```
 
+## 👨‍💻 My Role & Contributions
+
+**Abdelbarie Tijani — Backend Development & Database Integration**
+
+My technical contributions included:
+
+- Developing backend functionality using PHP.
+- Implementing and managing the MySQL database using SQL.
+- Connecting the PHP backend to the database using PDO.
+- Writing SQL queries for data retrieval and manipulation.
+- Integrating backend functionality with the frontend.
+- Managing data persistence for user budgets and transactions.
+- Testing and validating database operations using phpMyAdmin.
+- Troubleshooting backend and database integration issues.
+
 ## 🚀 Installation & Setup
 
 ### Prerequisites
